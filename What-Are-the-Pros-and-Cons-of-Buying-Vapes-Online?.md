@@ -17,7 +17,6 @@
 <p><img src="https://gcs.ivapeman.com/wp-content/uploads/2025/04/202504011057092997-1024x1024.jpg" border="0" alt="" width="430" height="430" style="display: block; margin-left: auto; margin-right: auto;"></p>
 <h3 style="text-align: justify;">5. Discreet Shopping and Delivery</h3>
 <p style="text-align: justify;">Some users prefer privacy when purchasing vape products. Buying online ensures discretion, as your order arrives in plain packaging and without the need to interact face-to-face. <strong>Ivapeman&rsquo;s</strong> delivery service on <strong>Alibarbar</strong> prioritizes customer confidentiality while ensuring timely and secure shipping.</p>
-<h2 style="text-align: justify;">&nbsp;</h2>
 <h2 style="text-align: justify;">Cons of Buying Vapes Online</h2>
 <h3 style="text-align: justify;">1. Delayed Gratification</h3>
 <p style="text-align: justify;">Unlike buying from a local vape shop where you can walk out with your product immediately, buying online means waiting for delivery. Even with fast shipping options, there&rsquo;s a wait time involved. If you run out of supplies unexpectedly, this delay can be frustrating.</p>
